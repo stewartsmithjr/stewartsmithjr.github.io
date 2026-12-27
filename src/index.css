@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Hanken+Grotesk:wght@400;500;600&display=swap');
+
+/* Change a color here and it changes everywhere */
+:root {
+    --bg: #111b2b;
+    --panel: #16233a;
+    --line: #2f4160;
+    --line-bright: #4a5f80;
+    --text: #b9c4d4;
+    --heading: #f2f5fa;
+    --accent: #ffc46b;
+    --heading-font: 'Bricolage Grotesque', system-ui, sans-serif;
+    --body-font: 'Hanken Grotesk', system-ui, sans-serif;
+    color-scheme: dark;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--body-font);
+    font-size: 18px;
+    line-height: 1.55;
+}
+
+/* The page column, with the two long side lines */
+#root {
+    max-width: 1126px;
+    min-height: 100vh;
+    margin: 0 auto;
+    border-left: 1px solid var(--line);
+    border-right: 1px solid var(--line);
+}
+
+h1,
+h2 {
+    margin: 0;
+    color: var(--heading);
+    font-family: var(--heading-font);
+}
+
+p {
+    margin: 0;
+}
+
+a {
+    color: var(--heading);
+    font-weight: 600;
+    text-underline-offset: 4px;
+}
+
+    a:hover {
+        color: var(--accent);
+    }
+
+    a:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+    }

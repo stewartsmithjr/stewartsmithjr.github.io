@@ -1,0 +1,198 @@
+/* ---------- Top of the page ---------- */
+
+#header {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    column-gap: 64px;
+    padding: 88px 32px 64px;
+}
+
+    #header h1 {
+        grid-column: 1 / -1;
+        margin-bottom: 32px;
+        font-size: clamp(56px, 10.4vw, 133px);
+        font-weight: 800;
+        line-height: 0.95;
+        letter-spacing: -0.035em;
+    }
+
+    #header p {
+        grid-column: 1;
+    }
+
+    #header .lead {
+        margin-bottom: 14px;
+        color: var(--heading);
+        font-size: 24px;
+        font-weight: 500;
+        line-height: 1.4;
+    }
+
+    /* The four buttons */
+    #header .links {
+        grid-column: 2;
+        grid-row: 2 / span 2;
+        align-self: end;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+.links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 46px;
+    padding: 0 18px;
+    border: 1px solid var(--line-bright);
+    border-radius: 4px;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+    .links a:hover {
+        border-color: var(--accent);
+    }
+
+.links .resume {
+    border-color: var(--accent);
+    background: var(--accent);
+    color: var(--bg);
+    font-weight: 600;
+}
+
+    .links .resume:hover {
+        background: var(--heading);
+        border-color: var(--heading);
+    }
+
+/* ---------- Corner arrows ---------- */
+
+.ticks {
+    position: relative;
+}
+
+    .ticks::before,
+    .ticks::after {
+        content: '';
+        position: absolute;
+        top: -4.5px;
+        border: 5px solid transparent;
+    }
+
+    .ticks::before {
+        left: 0;
+        border-left-color: var(--line-bright);
+    }
+
+    .ticks::after {
+        right: 0;
+        border-right-color: var(--line-bright);
+    }
+
+/* ---------- Project boxes ---------- */
+
+.project {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 16px 48px;
+    padding: 40px 32px;
+    border-top: 1px solid var(--line);
+}
+
+    /* Left side */
+    .project > * {
+        flex: 1 1 320px;
+        min-width: 0;
+    }
+
+        /* Right side, a bit wider */
+        .project > * + * {
+            flex: 1.7 1 340px;
+        }
+
+    /* Space between the lines of text */
+    .project > div {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .project h2 {
+        font-size: 28px;
+        font-weight: 600;
+        line-height: 1.15;
+        letter-spacing: -0.01em;
+    }
+
+    .project p {
+        max-width: 62ch;
+    }
+
+    .project .tech {
+        color: var(--accent);
+        font-size: 16px;
+    }
+
+    .project img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 6px;
+    }
+
+/* The lighter boxes: the tracker and About me */
+.featured {
+    padding: 48px 32px;
+    background: var(--panel);
+}
+
+    .featured > div {
+        align-self: center;
+    }
+
+    .featured h2 {
+        font-size: 40px;
+        font-weight: 800;
+        line-height: 1.08;
+        letter-spacing: -0.02em;
+    }
+
+/* Last line of About me */
+.project .looking {
+    color: var(--heading);
+    font-weight: 500;
+}
+
+.looking a {
+    color: var(--accent);
+}
+
+/* ---------- Bottom of the page ---------- */
+
+#spacer {
+    height: 72px;
+    border-top: 1px solid var(--line);
+}
+
+/* ---------- Phones and small tablets ---------- */
+
+@media (max-width: 900px) {
+    #header {
+        display: block;
+        padding: 40px 20px;
+    }
+
+        #header .links {
+            margin-top: 32px;
+        }
+
+    .links a {
+        padding: 0 10px;
+    }
+
+    .project,
+    .featured {
+        padding: 32px 20px;
+    }
+}
