@@ -60,7 +60,7 @@ function App() {
                     </div>
                     <div>
                        
-                        <img src="./visuals/ex-gameplay-clip.mp4"></img>
+                        <video src="./visuals/ex-gameplay-clip.mp4" autoPlay muted loop playsInline></video>
                     </div>
                 </section>
                 <section className="project">
