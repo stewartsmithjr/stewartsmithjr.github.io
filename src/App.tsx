@@ -56,11 +56,11 @@ function App() {
                 <section className="project featured">
                     <div>
                         <h2>{EX.title}</h2>
-                        <p className="tech">{EX.technologies.join(" | ")} </p>
+                        <p className="tech">{EX.technologies.join(" | ")} </p> <p>{EX.description}</p>
                     </div>
                     <div>
                        
-                        <p>{EX.description}</p>
+                        <img src="./visuals/ex-gameplay-clip.mp4"></img>
                     </div>
                 </section>
                 <section className="project">
