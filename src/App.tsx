@@ -83,7 +83,9 @@ function App() {
                 </div>
                 <div>
                     <p>My name is Stewart Smith Jr. I'm a Computer Science graduate of Florida International University. C# is my strongest language, with six years of experience from school, game development and personal projects. I've also built projects with Java, TypeScript, JavaScript, C++ and SQL.</p>
+                    <p>I finished my degree while working full time, and I've been building my own multiplayer game since 2022.</p>
                     <p>I work as an IT Helpdesk Technician, where I've closed more than 3,600 tickets and ranked #1 of 50 technicians for multiple months. Many of my project ideas come from that work, because I like building tools that fix problems I've seen myself.</p>
+                    
                     <p className = "looking">I'm looking for an entry-level software engineering role where I can use my programming skills and support experience to build tools people need. For further inquiries,  feel free to reach out to me at <a href="mailto:stewartsmithjr@gmail.com">stewartsmithjr@gmail.com</a>.</p>
 
                 </div>
