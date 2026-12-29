@@ -13,8 +13,8 @@ function App() {
         <>
             <section id="header">
                 <h1> Stewart Smith Jr</h1>
-                <p className = "lead">I build internal tools and business apps with C# and .NET, with web front ends in React and Angular. </p>
-                <p>I also work on a help desk, so I see every day what makes software easy or frustrating to use.</p>
+                <p className = "lead">I build internal tools and business apps, mainly in C# and .NET, with web front ends in React and Angular. </p>
+                <p>Currently, I work on a help desk, where I see every day what makes software easy or frustrating to use.</p>
                 <p className="links"> <a className="resume" href="/resume.pdf">Resume</a> <a href="https://github.com/stewartsmithjr">GitHub </a> <a href="https://www.linkedin.com/in/stewart-smith-jr/">LinkedIn</a> <a href="mailto:stewartsmithjr@gmail.com">Email</a></p>
             </section>
             <section id="center">
@@ -60,7 +60,7 @@ function App() {
                     </div>
                     <div>
                        
-                        <img src="./visuals/ex-gameplay-clip.mp4"></img>
+                        <video src="./visuals/ex-gameplay-clip.mp4" autoPlay muted loop playsInline></video>
                     </div>
                 </section>
                 <section className="project">
@@ -82,9 +82,11 @@ function App() {
                     <h2>About Me</h2>
                 </div>
                 <div>
-                    <p>I'm a Computer Science graduate of Florida International University with six years of C# experience from school, games and personal projects.</p>
-                    <p>I work as an IT Helpdesk Technician, where I've closed more than 3,600 tickets and ranked #1 of 50 technicians for multiple months. That's where my project ideas come from: I like building tools that fix problems I've seen people run into.</p>
-                    <p className = "looking">I'm looking for an entry-level software engineering role. Email me at <a href="mailto:stewartsmithjr@gmail.com">stewartsmithjr@gmail.com</a></p>
+                    <p>My name is Stewart Smith Jr. I'm a Computer Science graduate of Florida International University. C# is my strongest language, with six years of experience from school, game development and personal projects. I've also built projects with Java, TypeScript, JavaScript, C++ and SQL.</p>
+                    <p>I finished my degree while working full time, and I've been building my own multiplayer game since 2022.</p>
+                    <p>I work as an IT Helpdesk Technician, where I've closed more than 3,600 tickets and ranked #1 of 50 technicians for multiple months. Many of my project ideas come from that work, because I like building tools that fix problems I've seen myself.</p>
+                    
+                    <p className = "looking">I'm looking for an entry-level software engineering role where I can use my programming skills and support experience to build tools people need. For further inquiries,  feel free to reach out to me at <a href="mailto:stewartsmithjr@gmail.com">stewartsmithjr@gmail.com</a>.</p>
 
                 </div>
 
