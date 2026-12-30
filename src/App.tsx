@@ -22,6 +22,7 @@ function App() {
                     <div>
                        <h2>{tracker.title}</h2><p>{tracker.description}</p>
                         <p className="tech">{tracker.technologies.join(" | ")} </p>
+                        <p><a href={ tracker.liveLink} >Live Demo</a></p>
                         <p><a href={tracker.githubLink}> View code on GitHub</a></p>
                     </div>
                     <div>
