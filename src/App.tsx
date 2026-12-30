@@ -80,7 +80,7 @@ function App() {
             <section className="project featured">
              
                 <div>
-                    <img src = "20261217_211305.jpg."></img>
+                    <img src = "20261217_211305.jpg"></img>
                     <h2 className="aboutMe">About Me</h2>
                 </div>
                 <div>
