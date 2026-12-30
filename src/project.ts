@@ -44,7 +44,7 @@ export const Bike_Store: Project = {
 
 export const EX: Project = {
     title: '3D Multiplayer Game (EX)',
-    description: 'A 3D multiplayer combat game designed for up to 60 players. The server runs the AI and combat, so every player sees the same fight.',
+    description: 'A 3D multiplayer combat game designed for up to 60 players. Player input drives the combat, while the server runs the AI, applies damage and keeps every player in sync.',
     technologies: ['C#', 'Unity', 'Netcode for GameObjects'],
     githubLink:" ",
     liveLink:''
