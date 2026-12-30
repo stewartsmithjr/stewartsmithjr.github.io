@@ -23,7 +23,7 @@ export const tracker: Project =
     description: "A help desk app for managing support tickets and equipment. Technicians can filter the queue, assign work, update statuses and see each device's repair history.",
     technologies: ["Angular", "TypeScript", "SQL Server", "Entity Framework Core", "ASP.NET Core", "C#"],
     githubLink: "https://github.com/stewartsmithjr/-it-asset-tracker",
-    liveLink:"it-asset-ticket-tracker-ezc9g8azd5hff4cn.canadaeast-01.azurewebsites.net"
+    liveLink:"https://it-asset-ticket-tracker-ezc9g8azd5hff4cn.canadaeast-01.azurewebsites.net"
 };
 
 export const GeekText: Project = {
